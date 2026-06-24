@@ -290,6 +290,7 @@ Maintained by **[@darkvibez456](https://github.com/darkvibez456)**
 |------|-------------|:-----:|------|
 | ![Notion](https://img.shields.io/badge/Notion%20AI-000000?style=flat-square&logo=notion&logoColor=white) | AI writing assistant in Notion workspace | 💰 Addon | [→ Visit](https://notion.so) |
 | ![Mem](https://img.shields.io/badge/Mem.ai-8b5cf6?style=flat-square&logoColor=white) | AI-powered note taking and memory tool | ✅ / 💰 | [→ Visit](https://mem.ai) |
+| ![Remio](https://img.shields.io/badge/Remio-0f172a?style=flat-square&logoColor=white) | Local-first AI memory and knowledge base for files, webpages, recordings, emails, messages, images, and notes | ✅ / 💰 | [→ Visit](https://remio.ai/) |
 | ![Otter](https://img.shields.io/badge/Otter.ai-0ea5e9?style=flat-square&logoColor=white) | AI meeting transcription and notes | ✅ / 💰 | [→ Visit](https://otter.ai) |
 | ![Fireflies](https://img.shields.io/badge/Fireflies.ai-8b5cf6?style=flat-square&logoColor=white) | AI meeting recorder and note taker | ✅ / 💰 | [→ Visit](https://fireflies.ai) |
 | ![Zapier](https://img.shields.io/badge/Zapier%20AI-FF4A00?style=flat-square&logo=zapier&logoColor=white) | AI-powered workflow automation | ✅ / 💰 | [→ Visit](https://zapier.com) |

@@ -271,6 +271,7 @@ Maintained by **[@darkvibez456](https://github.com/darkvibez456)**
 
 | Tool | Description | Free? | Link |
 |------|-------------|:-----:|------|
+| ![Agent QA](https://img.shields.io/badge/Agent%20QA-6366f1?style=flat-square&logoColor=white) | Natural-language regression testing for web, Android, and iOS with reviewable run evidence | ✅ / Provider costs | [→ GitHub](https://github.com/vostride/agent-qa) |
 | ![LangChain](https://img.shields.io/badge/LangChain-22c55e?style=flat-square&logoColor=white) | Framework for building LLM applications | ✅ Open Source | [→ Visit](https://langchain.com) |
 | ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-8b5cf6?style=flat-square&logoColor=white) | Data framework for LLM-powered apps | ✅ Open Source | [→ Visit](https://llamaindex.ai) |
 | ![AutoGPT](https://img.shields.io/badge/AutoGPT-000000?style=flat-square&logoColor=white) | Autonomous AI agent framework | ✅ Open Source | [→ Visit](https://github.com/Significant-Gravitas/AutoGPT) |

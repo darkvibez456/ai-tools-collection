@@ -156,6 +156,7 @@ Maintained by **[@darkvibez456](https://github.com/darkvibez456)**
 | ![Runway](https://img.shields.io/badge/Runway%20ML-000000?style=flat-square&logoColor=white) | Professional AI video generation platform | ✅ / 💰 | [→ Visit](https://runwayml.com) |
 | ![Sora](https://img.shields.io/badge/Sora-74aa9c?style=flat-square&logo=openai&logoColor=white) | Text-to-video AI model by OpenAI | 💰 | [→ Visit](https://openai.com/sora) |
 | ![CapCut](https://img.shields.io/badge/CapCut%20AI-000000?style=flat-square&logoColor=white) | Video editor with built-in AI features | ✅ | [→ Visit](https://capcut.com) |
+| **LobbyClip** | Combines two photos of friends, couples or pets into hotel-lobby duo videos | Paid video; free layout previews | [→ Visit](https://www.lobbyclip.com/) |
 | ![Pika](https://img.shields.io/badge/Pika%20Labs-7c3aed?style=flat-square&logoColor=white) | Fast AI video generator | ✅ / 💰 | [→ Visit](https://pika.art) |
 | ![Synthesia](https://img.shields.io/badge/Synthesia-0ea5e9?style=flat-square&logoColor=white) | AI avatar video creator | 💰 | [→ Visit](https://synthesia.io) |
 | ![HeyGen](https://img.shields.io/badge/HeyGen-f97316?style=flat-square&logoColor=white) | Realistic AI human video generator | ✅ / 💰 | [→ Visit](https://heygen.com) |
